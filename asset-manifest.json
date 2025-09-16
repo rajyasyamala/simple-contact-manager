@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/simple-contact-manager/static/css/main.de39727c.css",
+    "main.js": "/simple-contact-manager/static/js/main.a1619110.js",
+    "static/js/453.ed3810f9.chunk.js": "/simple-contact-manager/static/js/453.ed3810f9.chunk.js",
+    "static/media/background.jpg": "/simple-contact-manager/static/media/background.9e9a9be2d668e9497452.jpg",
+    "index.html": "/simple-contact-manager/index.html",
+    "main.de39727c.css.map": "/simple-contact-manager/static/css/main.de39727c.css.map",
+    "main.a1619110.js.map": "/simple-contact-manager/static/js/main.a1619110.js.map",
+    "453.ed3810f9.chunk.js.map": "/simple-contact-manager/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de39727c.css",
+    "static/js/main.a1619110.js"
+  ]
+}
